@@ -6,6 +6,6 @@ import Content from '../FormContent.vue';
 describe('Content', () => {
   it('renders properly', () => {
     const wrapper = mount(Content);
-    expect(wrapper.text()).toContain('app-container');
+    expect(wrapper.find('.dx-widget').exists()).toBe(true);
   });
 });
