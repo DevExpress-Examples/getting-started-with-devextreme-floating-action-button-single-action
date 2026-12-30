@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import SpeedDialAction from 'devextreme-react/speed-dial-action';
 import config from 'devextreme/core/config';
 import notify from 'devextreme/ui/notify';
